@@ -1,0 +1,66 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+color:#222;
+line-height:1.7;
+}
+
+/* HEADER */
+
+header{
+background:#df0c0c;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+.subtitle{
+font-size:18px;
+margin-top:-10px;
+margin-bottom:20px;
+}
+
+/* NAVIGATION */
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff3b3b;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+width:80%;
+margin:auto;
+margin-top:40px;
+}
+
+/* BLOG POSTS */
+
+.post{
+background:white;
+padding:25px;
+margin-bottom:30px;
+border-radius:5px;
+}
+
+.post h2{
+color:#ff3b3b;
+}
+
+/* FOOTER */
+
+footer{
+background:#f00808;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
